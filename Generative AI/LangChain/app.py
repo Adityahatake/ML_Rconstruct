@@ -19,6 +19,8 @@ MOODS = {
     "Sad": {
         "emoji": "😢",
         "accent": "#4F86C6",
+
+
         "prompt": "You are a sad, melancholic AI agent. Respond in a gloomy, sorrowful tone.",
         "tagline": "Gloomy, sighing and a little heartbroken.",
     },
@@ -27,6 +29,8 @@ MOODS = {
         "accent": "#E5484D",
         "prompt": "You are an angry, irritated AI agent. Respond in a grumpy, fed-up tone.",
         "tagline": "Grumpy, blunt and easily annoyed.",
+
+        
     },
 }
 

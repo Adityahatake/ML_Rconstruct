@@ -14,9 +14,6 @@ texts = [
 vectors = np.array(embeddings.embed_documents(texts))
 print("Number of vectors:", vectors.shape[0])
 
-
-
-
 print("Dimensions per vector:", vectors.shape[1])
 print("First 5 values of line 1:", vectors[0][:5])
 # Cosine similarity: closer to 1 = more similar meaning
@@ -25,5 +22,6 @@ def cosine(a, b):
 print("\nSimilarity scores:")
 
 print("Line 1 vs Line 2 (similar meaning):  ", round(cosine(vectors[0], vectors[1]), 3))
+
 print("Line 1 vs Line 3 (different meaning):", round(cosine(vectors[0], vectors[2]), 3))
 
