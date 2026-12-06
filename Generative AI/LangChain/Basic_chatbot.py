@@ -17,6 +17,8 @@ messages = [
     # A very long conversation may exceed the model's context window.
 ]
 
+
+
 while True: #so it does not stop after a single response
 
     prompt=input("you: ")
