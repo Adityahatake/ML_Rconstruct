@@ -50,7 +50,6 @@ def reset_chat():
     """Runs the moment the mood is changed: start a fresh conversation."""
     st.session_state.history = []
 
-
 # ---------- Mood picker ----------
 
 mood_name = st.radio(
