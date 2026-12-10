@@ -46,6 +46,7 @@ for i, (metric, values) in enumerate(metrics.items(), 1):
     plt.ylabel("Score")
     plt.legend()
 
+
 plt.tight_layout()
 plt.suptitle("Performance Metrics of the Two-Stage CNN on Panoramic Radiographs", fontsize=14, y=1.03)
 plt.show()
